@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA 6 Fan Site</title>
+    <link rel="stylesheet" href="gta.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="logo"><img src="logo.webp" alt="logo"></div>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#characters">Characters</a>
+            <a href="#vehicles">Vehicles</a>
+            <a href="#city">City</a>
+            <a href="#footer">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        
+        <video autoplay loop muted class="hero-video">
+            <source src="postcard-vd.mp4" type="video/mp4">
+        </video>
+       <div class="hero-text">
+            <h1>GTA 6</h1>
+            <p>Welcome to the streets of Vice City</p>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters">
+    <h2>Characters</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="jason-1.webp" alt="man">
+            <span>Character 1</span>
+        </div>
+        <div class="card">
+            <img src="jason-2.webp" alt="man">
+            <span>Character 2</span>
+        </div>
+        <div class="card">
+            <img src="jason-3.webp" alt="man">
+            <span>Character 3</span>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Vehicles Section -->
+    <section id="vehicles">
+        <h2>woman</h2>
+        <div class="cards">
+            <div> <img src="lucia-1.webp" alt="woman"class="card">Car 1</div>
+           <div> <img src="lucia-2.webp" alt="woman"class="card">Car 2</div>
+           <div> <img src="lucia-3.webp" alt="woman"class="card">Bike 1</div>
+            
+        </div>
+    </section>
+
+    <!-- City Section -->
+    <section id="city">
+        <h2>City</h2>
+        <div class="cards">
+            <div class="card"><video autoplay loop muted>
+            <source src="output1.mp4" type="video/mp4">
+        </video>City View 1</div>
+
+        <div class="card"><video autoplay loop muted>
+            <source src="output2.mp4" type="video/mp4">
+        </video>City View 2</div>
+
+        <div class="card"><video autoplay loop muted>
+            <source src="output3.mp4" type="video/mp4">
+        </video>City View 3</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>© 2025 GTA 6 Fan Site | For learning purposes only</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+  
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    gsap.registerPlugin(ScrollTrigger);
+
+    ScrollTrigger.create({
+      start: 0,
+      end: "max",
+      onUpdate: (self) => {
+        // reversr -1 
+        if (self.direction === 1) {
+          // scrolling DOWN → hide
+          gsap.to(".hero-text", { opacity: 0, y: -30, duration: 0.4, ease: "power2.out" });
+        } else {
+          // scrolling UP → show
+          gsap.to(".hero-text", { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" });
+        }
+      }
+    });
+  });
+</script>
+</body>
+
+</html>
